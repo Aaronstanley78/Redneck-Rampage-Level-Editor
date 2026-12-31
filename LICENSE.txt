@@ -1,0 +1,19 @@
+RAMPAGE FORGE - LICENSE
+Copyright (c) 2026 AaronStanley. All rights reserved.
+
+1. You may download, use and copy Rampage Forge free of charge, for personal
+   or commercial use.
+2. You may share the original, unmodified release package, as long as this
+   license and the author's name and digital signature stay with it.
+3. You may not modify the program, distribute a modified version, remove or
+   replace its digital signature, or present it as your own work, except where
+   the law gives you that right regardless of this license.
+4. Maps you create with Rampage Forge belong to you. The sample maps may be
+   used and changed freely.
+5. Third-party components keep their own licenses. See
+   THIRD_PARTY_NOTICES.txt.
+6. The program is provided "as is", without warranty of any kind. The author
+   is not liable for any damage resulting from its use.
+
+Redneck Rampage is the property of its respective owners. This is an
+unofficial fan tool and contains no game file.

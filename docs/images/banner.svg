@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 260" role="img" aria-label="Rampage Forge, level editor for Redneck Rampage">
+<style>
+.w{fill:none;stroke:#eee2ce;stroke-width:3.5;stroke-linejoin:round;stroke-dasharray:1200;stroke-dashoffset:1200;animation:d 9s ease-in-out infinite}
+.p{stroke:#e0762a;stroke-width:2.5;animation-delay:.9s}
+.f{fill:#b05218;opacity:0;animation:f 9s ease-in-out infinite}
+.v{fill:#fac878;opacity:0;animation:v 9s ease-in-out infinite}
+.s{opacity:0;animation:v 9s ease-in-out infinite;animation-delay:1.6s}
+@keyframes d{0%{stroke-dashoffset:1200}38%,88%{stroke-dashoffset:0;opacity:1}97%,100%{stroke-dashoffset:0;opacity:0}}
+@keyframes f{0%,34%{opacity:0}46%,88%{opacity:.42}97%,100%{opacity:0}}
+@keyframes v{0%,18%{opacity:0}30%,88%{opacity:1}97%,100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.w,.f,.v,.s{animation:none;stroke-dashoffset:0;opacity:1}.f{opacity:.42}}
+</style>
+<defs><pattern id="g" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#ffdca8" stroke-opacity=".07"/></pattern></defs>
+<rect width="960" height="260" rx="14" fill="#1b1815"/><rect width="960" height="260" rx="14" fill="url(#g)"/>
+<path class="f" d="M600 60H760V140H600z"/><path class="f" d="M560 160H820V230H560z" style="animation-delay:.3s"/>
+<path class="w" d="M600 60H760V90H800V50H890V130H800V110H760V140H690V160H820V230H560V160H660V140H600z"/>
+<path class="w p" d="M620 76H656V104H620zM740 180H790V212H740zM760 90V110M800 90V110M660 140H690M660 160H690"/>
+<g class="v"><rect x="596" y="56" width="8" height="8"/><rect x="756" y="56" width="8" height="8"/><rect x="886" y="46" width="8" height="8"/><rect x="886" y="126" width="8" height="8"/><rect x="556" y="156" width="8" height="8"/><rect x="816" y="156" width="8" height="8"/><rect x="816" y="226" width="8" height="8"/><rect x="556" y="226" width="8" height="8"/></g>
+<g class="s"><path d="M590 214l8-18 8 18-8-5z" fill="#78e66e"/><circle cx="708" cy="92" r="5" fill="#ec5442"/><circle cx="846" cy="84" r="5" fill="#ec5442"/><circle cx="638" cy="90" r="5" fill="#62b0f0"/><circle cx="765" cy="196" r="5" fill="#e8965c"/></g>
+<text x="48" y="122" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-weight="800" font-size="60" fill="#f5e9d6">Rampage Forge</text>
+<text x="50" y="160" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="22" fill="#f08a35">Level editor for Redneck Rampage</text>
+<text x="50" y="192" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="17" fill="#a89a88">Solo, co-op and Redneck Match maps. By AaronStanley.</text>
+</svg>
